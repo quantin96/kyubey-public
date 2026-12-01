@@ -1,0 +1,1 @@
+import{G as e,h as t,m as n,ot as r,p as i}from"./index-Beb3Zut_.js";var a=r();function o({scramble:r,onClose:o}){let{settings:s,save:c}=n(),l=t(),u=e(r,s,l.enabledAlgs,l.revision);return(0,a.jsx)(i,{scramble:r,solver:u,settings:s,onSaveSettings:c,onClose:o})}export{o as default};
